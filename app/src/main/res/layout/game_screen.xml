@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/home_gradient"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/game_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GAME 1/5"
+        android:textSize="32sp"
+        android:textColor="@color/title_dark"
+        android:fontFamily="@font/k2d_regular"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:id="@+id/score_row"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="2"
+        app:layout_constraintTop_toBottomOf="@id/game_progress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:id="@+id/player1_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Player1"
+                android:textSize="28sp"
+                android:textColor="#FF4081"
+                android:fontFamily="@font/k2d_regular"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/player1_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2/3"
+                android:textSize="24sp"
+                android:textColor="#FF4081"
+                android:fontFamily="@font/k2d_regular" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/player2_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Player2"
+                android:textSize="28sp"
+                android:textColor="#2196F3"
+                android:fontFamily="@font/k2d_regular"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/player2_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1/3"
+                android:textSize="24sp"
+                android:textColor="#2196F3"
+                android:fontFamily="@font/k2d_regular" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/game_board"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:rowCount="3"
+        android:columnCount="3"
+        android:useDefaultMargins="false"
+        android:alignmentMode="alignBounds"
+        app:layout_constraintTop_toBottomOf="@id/score_row"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.8">
+
+        <Button
+            android:id="@+id/cell_00"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_01"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_02"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_10"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_11"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_12"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_bottom"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_20"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_21"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_right"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+
+        <Button
+            android:id="@+id/cell_22"
+            style="@style/BoardCell"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/cell_none"
+            android:layout_margin="0dp"
+            android:padding="0dp"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textSize="90dp"/>
+    </GridLayout>
+
+    <FrameLayout
+        android:id="@+id/winner_overlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:background="#AA000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/winner_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Player2 \nWins!"
+                android:textSize="90sp"
+                android:fontFamily="@font/k2d_regular"
+                android:layout_marginBottom="180dp" />
+
+            <Button
+                android:id="@+id/btn_main_menu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Main Menu"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/bg_dark"
+                android:fontFamily="@font/k2d_regular"
+                android:padding="16dp"
+                android:layout_marginBottom="24dp" />
+
+            <Button
+                android:id="@+id/btn_exit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Exit"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#F44336"
+                android:fontFamily="@font/k2d_regular"
+                android:padding="16dp" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

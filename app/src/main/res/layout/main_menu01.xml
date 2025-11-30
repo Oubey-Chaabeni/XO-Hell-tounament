@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/home_gradient">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="120dp"
+        android:fontFamily="@font/k2d_regular"
+        android:text="@string/title_main"
+        android:textColor="@color/title_dark"
+        android:textSize="48sp"
+        android:layout_gravity="center" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_play"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="@string/btn_play"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_shop"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="Shop"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+   <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_history"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="Match history"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+
+</LinearLayout>

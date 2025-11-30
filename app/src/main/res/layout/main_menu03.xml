@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/home_gradient">
+
+    <TextView
+        android:id="@+id/title_main"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="X-O Hell Tournament"
+        android:textSize="48sp"
+        android:textColor="@color/title_dark"
+        android:fontFamily="@font/k2d_regular"
+        android:layout_marginBottom="32dp"
+        android:layout_gravity="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="48dp"
+        android:weightSum="2">
+
+        <EditText
+            android:id="@+id/player1_name"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/btn_dark_bg"
+            android:backgroundTint="@null"
+            android:text="Player 1"
+            android:hint="Player 1"
+            android:textSize="24sp"
+            android:textColor="#FF69B4"
+            android:fontFamily="@font/k2d_regular"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:inputType="text"
+            android:autofillHints="name" />
+
+
+        <EditText
+            android:id="@+id/player2_name"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/btn_dark_bg"
+            android:backgroundTint="@null"
+            android:text="Player 2"
+            android:hint="Player 2"
+            android:textSize="24sp"
+            android:textColor="#1E90FF"
+            android:fontFamily="@font/k2d_regular"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:inputType="text"
+            android:autofillHints="name" />
+
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_start"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="START"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_shop"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="SHOP"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_history"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:background="@drawable/btn_dark_bg"
+        android:backgroundTint="@null"
+        android:text="MATCH HISTORY"
+        android:textSize="40sp"
+        android:textColor="@color/text_light"
+        android:fontFamily="@font/k2d_regular"
+        android:gravity="center"
+        android:includeFontPadding="false" />
+
+</LinearLayout>

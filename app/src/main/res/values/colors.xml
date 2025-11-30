@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your palette -->
+    <color name="bg_dark">#262452</color>       <!-- Buttons + board lines -->
+    <color name="text_light">#C8C8C8</color>    <!-- Button text -->
+    <color name="x_color">#5E0030</color>       <!-- X -->
+    <color name="o_color">#112734</color>       <!-- O -->
+
+    <!-- Gradient colors from your screenshot -->
+    <color name="grad_start">#04FFCD</color>
+    <color name="grad_end">#02997B</color>
+
+    <!-- Title text: choose one based on contrast -->
+    <!-- If the top of your gradient looks bright: use dark title -->
+    <color name="title_dark">#262452</color>
+    <!-- If the title looks dull or unreadable: use light title -->
+    <color name="title_light">#C8C8C8</color>
+</resources>

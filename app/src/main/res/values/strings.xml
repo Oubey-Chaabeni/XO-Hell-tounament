@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X-O Hell Tournament</string>
+    <string name="title_main">  X-O Hell Tournament</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_shop">SHOP</string>
+    <string name="btn_history">MATCH HISTORY</string>
+</resources>
