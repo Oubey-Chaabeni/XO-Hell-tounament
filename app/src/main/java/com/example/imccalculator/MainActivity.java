@@ -263,9 +263,8 @@ public class MainActivity extends AppCompatActivity {
             String line;
 
             while ((line = reader.readLine()) != null) {
-                // Expected format: "Player1 vs Player2 : Winner X"
                 String[] parts = line.split(": Winner ");
-                String players = parts[0].trim();   // "Player1 vs Player2"
+                String players = parts[0].trim();
                 String winner = parts.length > 1 ? parts[1].trim() : "";
 
                 LinearLayout row = new LinearLayout(this);
@@ -289,13 +288,12 @@ public class MainActivity extends AppCompatActivity {
                         String player2 = playerParts[1].trim();
                         playersView.setText(player1 + " vs " + player2);
 
-                        playersView.setTextColor(Color.parseColor("#5E0030")); // default Player1 colorg.
+                        playersView.setTextColor(Color.parseColor("#5E0030"));
                     }
                 }
 
                 TextView winnerView = new TextView(this);
-                LinearLayout.LayoutParams winnerParams = new LinearLayout.LayoutParams(
-                        0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
+                LinearLayout.LayoutParams winnerParams = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
                 winnerView.setLayoutParams(winnerParams);
                 winnerView.setText(winner);
                 winnerView.setTextSize(20);
@@ -334,11 +332,10 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-// Clear History button → wipes all saved match history
         btn_clear_history.setOnClickListener(view -> {
             try {
                 FileOutputStream fos = openFileOutput("match_history.txt", MODE_PRIVATE);
-                fos.write("".getBytes()); // overwrite file with empty content
+                fos.write("".getBytes());
                 fos.close();
                 Toast.makeText(this, "History cleared!", Toast.LENGTH_SHORT).show();
             } catch (Exception e) {
